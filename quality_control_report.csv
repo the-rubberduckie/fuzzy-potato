@@ -1,0 +1,12 @@
+Metric,Count,Notes
+Hoped to gather (Extract/Transform target),40,Total items in gallery JSON
+Actually gathered (Ready to Load),40,Metadata records written to CSV
+Resource files identified,40,Total image URLs across single & multi-image items
+Resource files ingested/verified,40,Images successfully downloaded & verified
+Failed metadata fetches,3,Items using fallback gallery metadata only
+Failed image downloads,0,Broken or non-image URLs skipped
+
+Error Log Details,,
+Error,,Metadata HTTP 503: https://www.loc.gov/resource/jpd.02798/
+Error,,"Metadata error (HTTPSConnectionPool(host='www.loc.gov', port=443): Read timed out. (read timeout=15)): https://www.loc.gov/resource/cph.3b52525/"
+Error,,Metadata HTTP 400: https://www.loc.gov/resource/rbc0001.2003juv0001/?sp=1
